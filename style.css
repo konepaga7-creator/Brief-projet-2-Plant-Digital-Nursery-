@@ -1,1 +1,87 @@
 
+
+body {
+  margin: 0 auto;                  
+  font-family: Arial, sans-serif;  
+  background-image: url("image/piment.png");  
+  background-size: cover;         
+  background-attachment: fixed;    
+  max-width: 400px;                
+}
+img {
+  max-width: 100%;  
+                
+}
+.tete {
+  display: flex;                   
+  justify-content: space-between;  
+  align-items: center;             
+  background-color: black;
+  padding: 10px;
+}
+.logo {
+  width: 90px;
+}
+nav a {
+  color: white;
+  text-decoration: none;           
+  margin-left: 10px;
+  font-size: 14px;
+}
+.bloc {
+  background-color: rgba(0, 0, 0, 0.5);  
+  margin: 15px 10px;               
+  padding: 15px;                   
+  border-radius: 10px;             
+  text-align: center;
+}
+h1, h2 {
+  color: white;
+}
+h3 {
+  background-color: white;        
+  color: black;
+  display: inline-block;
+  padding: 5px 15px;
+  border-radius: 20px;
+  font-size: 14px;
+}
+p {
+  color: white;
+}
+.grande-image {
+  width: 100%;
+  border-radius: 10px;
+}
+.ligne-images {
+  display: flex;                   
+  gap: 5px;                        
+}
+.ligne-images img {
+  width: 33%;                      
+  border-radius: 8px;
+}
+.texte-blanc {
+  background-color: white;
+  color: black;
+  padding: 10px;
+  border-radius: 8px;
+  font-size: 13px;
+}
+.bouton {
+  display: inline-block;
+  background-color: white;
+  color: black;
+  padding: 8px 15px;
+  border-radius: 20px;
+  text-decoration: none;
+  font-size: 13px;
+}
+footer {
+  background-color: black;
+  padding: 15px;
+  text-align: center;
+}
+footer h4 {
+  color: white;
+}
