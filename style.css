@@ -1,4 +1,10 @@
-
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Roboto",sans-serif;
+    font-optical-sizing:auto;
+}
 
 body {
   margin: 0 auto;                  
@@ -9,15 +15,17 @@ body {
   max-width: 400px;                
 }
 img {
-  max-width: 100%;  
+  max-width: 100%; 
+  min-width: 0; 
                 
 }
-.tete {
+.head {
   display: flex;                   
   justify-content: space-between;  
   align-items: center;             
   background-color: black;
   padding: 10px;
+  border-radius: 20px; 
 }
 .logo {
   width: 90px;
@@ -67,10 +75,11 @@ p {
   padding: 10px;
   border-radius: 8px;
   font-size: 13px;
+  
 }
 .bouton {
   display: inline-block;
-  background-color: white;
+  background-color: orange;
   color: black;
   padding: 8px 15px;
   border-radius: 20px;
