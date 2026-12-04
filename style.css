@@ -94,3 +94,48 @@ footer {
 footer h4 {
   color: white;
 }
+/* ===== FORMULAIRE ===== */
+form label {
+  display: block;                  /* le libellé passe au-dessus du champ */
+  text-align: left;
+  color: white;
+  font-size: 12px;
+  margin: 10px 0 3px 0;
+}
+
+input, select, textarea {
+  width: 100%;                     /* le champ prend toute la largeur */
+  box-sizing: border-box;          /* le padding ne fait pas dépasser le champ */
+  padding: 8px;
+  border: none;
+  border-radius: 8px;
+  font-size: 13px;
+}
+
+.erreur {
+  color: #ffb4a8;                  /* rouge clair pour le message d'erreur */
+  font-size: 12px;
+}
+
+.bouton-envoyer {
+  display: inline-block;
+  background-color: #ff9800;       /* orange */
+  color: black;
+  border: none;
+  padding: 8px 20px;
+  border-radius: 20px;
+  font-size: 13px;
+  margin-top: 10px;
+  cursor: pointer;                 /* la main apparaît au survol */
+}
+
+/* ===== MESSAGE DE REMERCIEMENT ===== */
+.merci {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.cache {
+  display: none;                   /* l'élément est invisible */
+}
