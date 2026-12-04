@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Votre avis - Plant Digital Nursery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header>
+    <img src="images/logo.png" alt="Logo Plant Digital Nursery" class="logo">
+    <nav>
+      <a href="index.html#accueil">Accueil</a>
+      <a href="index.html#etapes">Etape</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="bloc" id="avis">
+    <h3>Votre avis sur la visite</h3>
+
+    <form id="formulaire-avis">
+      <label for="prenom">Votre prénom</label>
+      <input type="text" id="prenom" placeholder="Paga">
+
+      <label for="etape-preferee">Étape préférée</label>
+      <select id="etape-preferee">
+        <option value="">Choisissez une étape</option>
+        <option value="etape1">Etape 1 : Choix des semences</option>
+        <option value="etape2">Etape 2 : Choix d'un site</option>
+        <option value="etape3">Etape 3 : Planche de pépinière</option>
+        <option value="etape4">Etape 4 : Pépinière</option>
+      </select>
+
+      <label for="message">Votre message</label>
+      <textarea id="message" rows="3" placeholder="Très clair, merci !"></textarea>
+
+      <p id="erreur" class="erreur"></p>
+      <button type="submit" class="bouton-envoyer">Envoyer</button>
+    </form>
+
+    <div id="remerciement" class="cache">
+      <p id="titre-merci" class="merci"></p>
+      <p>Votre avis a bien été reçu.</p>
+      <a href="index.html" id="lien-etape" class="bouton">Revoir l'étape choisie</a>
+      <a href="index.html#accueil" class="bouton-envoyer">Retour au menu</a>
+    </div>
+  </section>
+
+  <footer id="contact">
+    <h4>Contacts</h4>
+    <p>📞 +225 27 00 00 01 01</p>
+    <p>✉️ Plantdigital@225gmail.com</p>
+    <p>📍 Yamoussoukro, Côte d'Ivoire</p>
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
