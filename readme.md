@@ -2,7 +2,6 @@
 
 Site web statique qui présente, étape par étape, la conduite d'une pépinière de piment.
 Il sert d'outil pédagogique pour les visiteurs d'un salon de vulgarisation sur l'agriculture.
-
 Projet réalisé dans le cadre du **Brief 2** de la Digital Farming School.
 
 ## Auteur
@@ -17,9 +16,8 @@ Soit 80% d'images et vidéos et 20% de texte.
 
 ## Pages du site
 
-
- `index.html` :Page principale : accueil, les 4 étapes de la pépinière, contacts 
- `avis.html` : Formulaire d'avis du visiteur après la visite 
+ index.html :Page principale : accueil, les 4 étapes de la pépinière, contacts .
+ avis.html : Formulaire d'avis du visiteur après la visite .
 
 ## Les étapes présentées
 
@@ -30,34 +28,28 @@ Soit 80% d'images et vidéos et 20% de texte.
 
 ## Fonctionnalités
 
- Un header avec le logo et un menu pour naviguer (Accueil, Etape, Avis, Contact)
- Une page d'accueil qui présente le projet, avec un bouton vers les étapes
- 4 sections d'étapes, avec des images et un court texte explicatif
- Un bouton « Donner mon avis » à la fin de la visite
- Un formulaire d'avis (prénom, étape préférée, message) avec vérification des champs
- Un message de remerciement affiché sans recharger la page, avec un lien vers l'étape préférée du visiteur
+ Un header avec le logo et un menu pour naviguer (Accueil, Etape, Avis, Contact).
+ Une page d'accueil qui présente le projet, avec un bouton vers les étapes.
+ 4 sections d'étapes, avec des images et un court texte explicatif.
+ Un bouton « Donner mon avis » à la fin de la visite.
+ Un formulaire d'avis (prénom, étape préférée, message) avec vérification des champs.
+ Un message de remerciement affiché sans recharger la page, avec un lien vers l'étape préférée du visiteur.
 
 ## Technologies utilisées
 
-- HTML5 : la structure des pages (`header`, `nav`, `section`, `form`, `footer`)
-- CSS3 : le design (couleurs, tailles, mise en page )
-- JavaScript : la manipulation du DOM pour le formulaire d'avis
-- Figma : la maquette du site et du formulaire
+- HTML5 : la structure des pages .
+- CSS3 : le design .
+- JavaScript : la manipulation du DOM pour le formulaire d'avis.
+- Figma : la maquette du site et du formulaire.
 
 Aucun framework ni bibliothèque n'est utilisé.
 
 ## Structure du projet
 
 
-plant-digital-nursery/
-  index.html      (page principale)
-  avis.html       (page du formulaire d'avis)
-  style.css       (design des deux pages)
-  script.js       (comportement du formulaire)
-  images/         (images du site)
-  README.md       (ce fichier)
-
-
+plant-digital-nursery
+  index.html , avis.html , style.css , dom.js , image, README.md .
+         
 ## Comment ouvrir le site
 
 1. Télécharger ou cloner le projet
@@ -66,7 +58,8 @@ plant-digital-nursery/
 
 ## Liens
 
- Maquette Figma : (colle ton lien ici)
+ Maquette Figma : https://www.figma.com/proto/re2SfWm3bbO727K9iy7Lkc/Plant-Digital-Nursery?page-id=0%3A1&node-id=1-2&p=f&viewport=-640%2C-279%2C0.23&t=DxNwUhmoGUkMNB4E-1&scaling=contain&content-scaling=fixed
+
  Dépôt GitHub : https://github.com/konepaga7-creator/Brief-projet-2-Plant-Digital-Nursery-.git
 
 ## Contact
