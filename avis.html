@@ -9,45 +9,48 @@
 
 <body>
 
-  <header>
-    <img src="images/logo.png" alt="Logo Plant Digital Nursery" class="logo">
+  <header class="head">
+    <img src="image/logo.png" alt="Logo Plant Digital Nursery" class="logo">
     <nav>
       <a href="index.html#accueil">Accueil</a>
       <a href="index.html#etapes">Etape</a>
+      <a href="avis.html">Avis</a>
       <a href="index.html#contact">Contact</a>
     </nav>
   </header>
 
-  <section class="bloc" id="avis">
-    <h3>Votre avis sur la visite</h3>
+  <main>
+    <section class="bloc">
+      <h3>Votre avis sur la visite</h3>
 
-    <form id="formulaire-avis">
-      <label for="prenom">Votre prénom</label>
-      <input type="text" id="prenom" placeholder="Veuillez saisir votre prénom ">
+      <form id="formulaire-avis">
+        <label for="prenom">Votre prénom</label>
+        <input type="text" id="prenom" placeholder="Veuillez saisir votre prénom">
 
-      <label for="etape-preferee"> Quelle est votre étape préférée ?</label>
-      <select id="etape-preferee">
-        <option value="">Choisissez une étape</option>
-        <option value="etape1">Etape 1 : Choix des semences</option>
-        <option value="etape2">Etape 2 : Choix d'un site</option>
-        <option value="etape3">Etape 3 : Planche de pépinière</option>
-        <option value="etape4">Etape 4 : Pépinière</option>
-      </select>
+        <label for="etape-preferee">Quelle est votre étape préférée ?</label>
+        <select id="etape-preferee">
+          <option value="">Choisissez une étape</option>
+          <option value="etape1">Etape 1 : Choix des semences</option>
+          <option value="etape2">Etape 2 : Choix d'un site</option>
+          <option value="etape3">Etape 3 : Planche de pépinière</option>
+          <option value="etape4">Etape 4 : Pépinière</option>
+        </select>
 
-      <label for="message">Votre avis et suggestions </label>
-      <textarea id="message" rows="3" placeholder="Merci à vous !"></textarea>
+        <label for="message">Votre avis et suggestions</label>
+        <textarea id="message" rows="3" placeholder="Merci à vous !"></textarea>
 
-      <p id="erreur" class="erreur"></p>
-      <button type="submit" class="bouton-envoyer">Envoyer</button>
-    </form>
+        <p id="erreur" class="erreur"></p>
+        <button type="submit" class="bouton" >Envoyer</button>
+      </form>
 
-    <div id="remerciement" class="cache">
-      <p id="titre-merci" class="merci"></p>
-      <p>Votre avis a bien été reçu.</p>
-      <a href="index.html" id="lien-etape" class="bouton">Revoir l'étape choisie</a>
-      <a href="index.html#accueil" class="bouton-envoyer">Retour au menu</a>
-    </div>
-  </section>
+      <div id="remerciement">
+        <p id="titre-merci" class="cache"></p>
+        <p>Votre avis a bien été reçu.</p>
+        <a href="index.html" id="lien-etape" class="bouton">Revoir l'étape choisie</a>
+        <a href="index.html#accueil" class="bouton">Retour au menu</a>
+      </div>
+    </section>
+  </main>
 
   <footer id="contact">
     <h4>Contacts</h4>
